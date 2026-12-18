@@ -1,8 +1,11 @@
-#include <iostream> #include <vector> #include <queue> using namespace std; 
+#include <iostream> 
+#include <vector>
+ #include <queue> 
+ using namespace std; 
 
 const int INF = 1000000000; void header() { 
 
-cout << "Name	: "Saloni Patel" << endl; 
+cout << "Name	: Saloni Patel" << endl; 
 
 cout << "Roll No : 2400320100964" << endl << endl; 
 
